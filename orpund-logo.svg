@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Orpund Coiffeur Logo">
+  <rect width="128" height="128" rx="8" fill="#080808"/>
+  <path fill="#ffffff" d="M87 24c-7-7-17-10-28-9-10 1-19 6-25 14 12-2 23 1 31 8l9 8 13-21Zm-56 9c-6 8-9 18-8 29 1 12 7 23 17 30l4-16c-8-8-11-19-9-30l-4-13Zm14 60c7 5 15 8 24 8h7l-4-12c-9 2-19 0-27-6v10Zm30-8 17 3-9-12 5-9-6-5 8-13-8 1-10-9-4 8 4 9-4 8 7 19Z"/>
+  <path fill="#b89a53" d="M32 104h64v5H32z"/>
+</svg>
