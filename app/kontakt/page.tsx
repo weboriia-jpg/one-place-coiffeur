@@ -1,0 +1,17 @@
+import { CalendarDays, Phone, Scissors } from "lucide-react";
+
+function Logo() {
+  return <span className="logo"><img src="/orpund-logo-reference.png" alt="" /><span><strong>ONE PLACE</strong><small>COIFFEUR</small></span></span>;
+}
+
+function Header() {
+  return <header className="siteHeader"><a href="/" aria-label="One Place Coiffeur Startseite"><Logo /></a><nav className="nav" aria-label="Hauptnavigation"><a href="/">Startseite</a><a href="/cuts">Cuts</a><a href="/standort">Standort</a><a href="/kontakt" aria-current="page">Kontakt</a></nav><a className="goldButton headerBooking" href="/?book=1">Termin buchen</a></header>;
+}
+
+function Footer() {
+  return <footer className="siteFooter contactFooter"><div className="footerBrand"><Logo /><p>Haarschnitt · Bart · Augenbrauen · Kinder</p><p>Präzise Schnitte und persönliche Beratung in Orpund.</p></div><div className="footerColumn"><h3>Navigation</h3><a href="/">Startseite</a><a href="/cuts">Cuts</a><a href="/standort">Standort</a><a href="/kontakt">Kontakt</a></div><div className="footerColumn"><h3>Kontakt</h3><a href="tel:+41323551222">032 355 12 22</a><a href="/impressum">Impressum</a></div><div className="footerColumn contactFooterNote"><h3>Direkt für dich da</h3><span>Fragen zu deinem Termin?</span><span>Ruf uns einfach an.</span></div><div className="footerBottom"><span>© 2026 One Place Coiffeur. Alle Rechte vorbehalten.</span><span>Bilder: Unsplash</span></div></footer>;
+}
+
+export default function KontaktPage() {
+  return <main className="subpage contactPage"><Header /><section className="contactIntro"><div className="contactIntroCopy"><p className="kicker">KONTAKT</p><h1>Ein kurzer Anruf.<br /><em>Ein frischer Schnitt.</em></h1><p>Du hast eine Frage oder möchtest deinen Besuch planen? Wir sind direkt erreichbar und helfen dir gerne weiter.</p><div className="subpageActions"><a className="outlineButton darkOutline" href="/?book=1"><CalendarDays size={18} /> Online Termin buchen</a></div></div><div className="contactCallout"><a className="contactCalloutIcon" href="tel:+41323551222" aria-label="One Place Coiffeur anrufen"><Phone /></a><p className="kicker">DIREKT ERREICHBAR</p><h2>Wir freuen uns<br /><em>auf deinen Anruf.</em></h2><a href="tel:+41323551222">032 355 12 22</a><span>Persönliche Beratung für deinen nächsten Schnitt.</span></div></section><section className="contactOptions"><div className="contactOptionsIntro"><p className="kicker">SO ERREICHST DU UNS</p><h2>Wähle den Weg,<br /><em>der zu dir passt.</em></h2><p>Ob direkt buchen oder kurz nachfragen: Bei One Place Coiffeur bleibt es unkompliziert.</p></div><div className="contactOptionGrid"><article className="contactOptionCard"><span className="contactOptionIcon"><CalendarDays /></span><p className="kicker">ONLINE</p><h3>Termin reservieren</h3><p>Wähle deine Leistungen, Personen, Datum und eine freie Zeit direkt im Buchungssystem.</p><span className="contactOptionHint">Leistung · Personen · freie Zeit</span></article><article className="contactOptionCard image"><img src="/stock/barber-interior.jpg" alt="Arbeitsplatz in einem modernen Barbershop" /><div><p className="kicker">ONE PLACE</p><h3>Dein Schnitt.<br /><em>Dein Stil.</em></h3><span className="contactOptionHint">Kirchweg 2 · 2552 Orpund</span></div></article></div></section><section className="contactFinal"><Scissors /><div><p className="kicker">BEREIT FÜR DEINEN NÄCHSTEN LOOK?</p><h2>Wir sehen uns<br /><em>im Salon.</em></h2></div></section><Footer /></main>;
+}
